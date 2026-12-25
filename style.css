@@ -73,10 +73,29 @@ small { font-size: 14px; color: var(--soft); }
 .misek dt { font-size: 15.5px; color: var(--soft); }
 .misek dd { display: flex; gap: 14px; }
 .misek b { min-width: 3.1em; text-align: right; font-variant-numeric: tabular-nums; }
-.unnepdoboz ul { list-style: none; margin: 0 0 14px; padding: 0; }
-.unnepdoboz li { padding: 8px 0; border-top: 1px solid var(--line); }
-.unnepdoboz b { display: block; font-size: 15.5px; font-weight: 400; color: var(--soft); }
-.unnepdoboz small { font-size: 15px; }
+
+/* Naptár és ünneplisták */
+.unneplista { list-style: none; margin: 0 0 16px; padding: 0; }
+.unneplista li { padding: 8px 0; border-top: 1px solid var(--line); line-height: 1.45; }
+.unneplista time, .unneplista small { display: block; color: var(--soft); font-size: 15.5px; }
+.naptar { margin: 8px 0 44px; padding: 20px 24px 16px; background: var(--tint); }
+.naptar:empty { display: none; }
+.naptarfej { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.naptarfej button { width: 48px; height: 44px; border: 1px solid var(--line); border-radius: 3px; background: #fff; color: var(--green); font: 36px/1 var(--title); cursor: pointer; }
+.naptartest { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px 36px; }
+.naptar table { width: 100%; border-collapse: collapse; align-self: start; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.naptar th { padding: 0 0 6px; color: var(--soft); font-size: 14.5px; font-weight: 400; }
+.naptar td { padding: 2px; text-align: center; }
+.naptar td > * { display: grid; place-content: center; width: 100%; max-width: 44px; height: 42px; margin: auto; padding: 0; border: 0; border-radius: 3px; background: none; color: inherit; font: inherit; font-size: 16.5px; }
+.naptar td button { cursor: pointer; font-weight: 600; }
+.naptar td .egyhazi, .jelek .egyhazi { background: #fff; box-shadow: inset 0 0 0 1.5px var(--link); color: var(--link); }
+.naptar td .sajat, .jelek .sajat { background: var(--green); color: #fff; }
+.naptar [aria-current] > * { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; font-weight: 700; }
+.naptar .unneplista .sajat span { font-weight: 600; }
+.naptar .jelolt { background: #fff; box-shadow: -10px 0 #fff, 10px 0 #fff; }
+.jelek { margin: 14px 0 0; color: var(--soft); font-size: 15px; }
+.jelek span { margin-right: 18px; white-space: nowrap; }
+.jelek i { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 2px; vertical-align: -1px; }
 
 /* Belső oldalak */
 .oldal, .galeria { padding-block: 44px 80px; }
@@ -123,10 +142,14 @@ small { font-size: 14px; color: var(--soft); }
 .rend div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 9px 0; border-top: 1px solid var(--line); }
 .rend dd { font-weight: 600; font-variant-numeric: tabular-nums; }
 .rend div:first-child dd { font: 700 27px/1 var(--title); color: var(--green); }
+.szoveg .sorban { padding: 0; }
+.sorban li { display: grid; grid-template-columns: 240px minmax(0, 1fr) auto; gap: 0 20px; align-items: baseline; margin: 0; }
+.sorban time { font-size: inherit; color: inherit; }
 
-.evkor div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); }
+.evkor { margin-top: 18px; }
+.evkor div { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 1px solid var(--line); }
 .evkor dt { font: 700 20px/1.35 var(--title); color: var(--green); }
-.evkor h2 { font-size: 22px; color: var(--ink); }
+.evkor h3 { font-size: 22px; }
 .evkor p { margin: 6px 0 0; }
 .evkor .hol { margin: 0; color: var(--soft); font-size: 16px; }
 .evkor + .apro { margin-top: 28px; }
@@ -192,7 +215,11 @@ small { font-size: 14px; color: var(--soft); }
   .hirsor h3 { font-size: 20px; }
   .hirsor p { font-size: 16.5px; }
   .kep.jobbra, .bemutato .jobbra, .oldal > .adatlap { float: none; width: 100%; margin: 0 0 24px; }
-  .evkor div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .evkor div, .sorban li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .naptar { padding: 16px 12px 12px; }
+  .naptar td { padding: 1px; }
+  .naptarfej button { width: 44px; }
+  .naptarfej h2 { font-size: clamp(19px, 5.6vw, 26px); }
   .adatok div { grid-template-columns: 104px minmax(0, 1fr); gap: 14px; }
   .album { columns: 1; }
   .oldal > .kepsor { grid-template-columns: minmax(0, 1fr); }
@@ -202,7 +229,7 @@ small { font-size: 14px; color: var(--soft); }
 
 /* Nyomtatás, főleg a miserendhez */
 @media print {
-  .tervezet, #menu, .menugomb, .lab, .ugras, .vissza, .oldalsav { display: none; }
+  .tervezet, #menu, .menugomb, .lab, .ugras, .vissza, .oldalsav, .naptarfej button { display: none; }
   body { font-size: 11.5pt; line-height: 1.5; }
   h1 { font-size: 26pt; }
   h2 { font-size: 17pt; }

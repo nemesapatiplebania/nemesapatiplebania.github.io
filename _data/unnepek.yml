@@ -1,48 +1,100 @@
-# Az év ünnepei. Amelyiknél "fo: true" áll, az a kezdőlapon is megjelenik.
-- mikor: március
-  nev: Szent József-kilenced
+# Ünnepek és események. Ebből készül a naptár az Ünnepeink oldalon, a kezdőlapon a közelgő ünnepek
+# listája és a Miserend oldalon a szentségimádás. Az évszámot és a hét napját az oldal magától kiírja.
+#
+# ÚJ ESEMÉNY: másold ezt a négy sort a "Saját ünnepeink" alá a # jelek nélkül, és írd át.
+#
+# - nev: Elsőáldozás
+#   hol: Nemesapáti
+#   datum: 2027-05-09
+#   ido: "10:00"
+#
+# ISMÉTLŐDŐ ÜNNEP: a "datum" helyett ezek közül áll ott egy.
+#   minden_ev: "04-01"    minden évben április 1-jén
+#   husvet: 70            húsvétvasárnap után 70 nappal (előtte mínusz jellel)
+#   vasarnap: "11-27"     november 27-én vagy az utána következő első vasárnapon
+#   eddig: "04-30"        nincs állandó napja: a "mikor" szövege jelenik meg, és eddig a napig biztosan megvolt
+#
+# Ha valamelyik évben más napra kerül, írd hozzá például, hogy   kiveve: [2028]
+# és abban az évben vedd fel külön is, pontos dátummal.
+#
+# fo: true      a kezdőlapon is megjelenik
+# imadas: true  a Miserend oldalon is megjelenik
+
+# Saját ünnepeink
+- nev: Szent József-kilenced
   hol: Nemesapáti
+  mikor: március
+  eddig: "03-19"
   leiras: A március 19-i ünnep előtt kilenc alkalommal, egy-egy órára gyűlnek össze imádkozni és énekelni a közösségi házban. A régi szokást 2011 körül elevenítették fel, a szövegét a helybeliek állították össze régi imádságokból és énekekből.
-- mikor: április 1.
-  nev: Szentségimádási nap
+- nev: Szentségimádási nap
   hol: Nemesapáti
+  minden_ev: "04-01"
   fo: true
-- mikor: április vége
-  nev: Búzaszentelés
+  imadas: true
+- nev: Búzaszentelés
   hol: Nemesapáti
+  mikor: április vége
+  eddig: "04-30"
   leiras: Szent Márk napja (április 25.) körül templomi zászlókkal vonulnak ki a falu fölé, a villámsújtotta kereszthez, és a pap megáldja a búzát. A keresztet 1924-ben állította egy ifjú férj az esküvőjekor. Kétszer is belecsapott a villám, 2007-ben göcseji csengős keresztként újították meg.
-- mikor: június
-  nev: Jézus Szíve vasárnapja, búcsú
+- nev: Jézus Szíve vasárnapja, búcsú
   hol: Vöckönd
-  leiras: Az úrnapja utáni hét vasárnapja. 2027-ben június 6-ra esik.
+  mikor: június
+  husvet: 70
+  leiras: Az úrnapja utáni hét vasárnapja, ezért minden évben más napra esik.
   fo: true
-- mikor: július vége
-  nev: Járművek megáldása
+- nev: Járművek megáldása
   hol: mindhárom falu
+  mikor: július vége
+  eddig: "07-31"
   leiras: Szent Kristóf ünnepéhez kapcsolódva autókat, traktorokat, kerékpárokat és a gyerekek rollereit is megáldja a plébános.
-- mikor: augusztus 2.
-  nev: Szentóra
+- nev: Szentóra
   hol: Nemesapáti
+  minden_ev: "08-02"
   fo: true
-- mikor: szeptember 14.
-  nev: A Szent Kereszt felmagasztalása
+  imadas: true
+- nev: A Szent Kereszt felmagasztalása
   hol: Nemesapáti
+  minden_ev: "09-14"
   leiras: A templomkerti kálvária kápolnájának ünnepe. Ilyenkor gyalogos zarándokok is érkeznek a keresztúthoz.
   fo: true
-- mikor: október 2.
-  nev: Szentségimádási nap
+- nev: Szentségimádási nap
   hol: Nemesapáti
+  minden_ev: "10-02"
   fo: true
-- mikor: október 8.
-  nev: Magyarok Nagyasszonya, búcsú
+  imadas: true
+- nev: Magyarok Nagyasszonya, búcsú
   hol: Alsónemesapáti
+  minden_ev: "10-08"
   fo: true
-- mikor: december 6.
-  nev: Szent Miklós püspök, búcsú
+- nev: Szent Miklós püspök, búcsú
   hol: Nemesapáti
+  minden_ev: "12-06"
   leiras: Templomunk védőszentjének ünnepe. Szent Miklós a legenda szerint titokban segített egy szegény család lányain, ezért teszik ki a gyerekek ma is a cipőjüket az ablakba.
   fo: true
-- mikor: december közepe
-  nev: Szállást keres a Szent Család
+- nev: Szállást keres a Szent Család
   hol: Nemesapáti
+  mikor: december közepe
+  eddig: "12-24"
   leiras: Karácsony előtt kilenceddel idézik fel a közösségi házban, hogyan keresett szállást Mária és József. A plébánia egyik legrégebbi szokása.
+
+# Az egyházi év nagyobb ünnepei. Ezek csak a naptárban és a kezdőlapon látszanak, nem kell hozzájuk nyúlni.
+- { nev: "Újév, Szűz Mária, Isten anyja", minden_ev: "01-01" }
+- { nev: Vízkereszt, minden_ev: "01-06", fo: true }
+- { nev: Hamvazószerda, husvet: -46, fo: true }
+- { nev: Virágvasárnap, husvet: -7 }
+- { nev: Nagycsütörtök, husvet: -3 }
+- { nev: Nagypéntek, husvet: -2 }
+- { nev: Nagyszombat, husvet: -1 }
+- { nev: Húsvétvasárnap, husvet: 0, fo: true }
+- { nev: Húsvéthétfő, husvet: 1 }
+- { nev: Urunk mennybemenetele, husvet: 42 }
+- { nev: Pünkösdvasárnap, husvet: 49, fo: true }
+- { nev: Pünkösdhétfő, husvet: 50 }
+- { nev: Úrnapja, husvet: 63 }
+- { nev: Nagyboldogasszony, minden_ev: "08-15", fo: true }
+- { nev: Szent István király, minden_ev: "08-20" }
+- { nev: Mindenszentek, minden_ev: "11-01", fo: true }
+- { nev: Halottak napja, minden_ev: "11-02" }
+- { nev: Advent első vasárnapja, vasarnap: "11-27", fo: true }
+- { nev: Karácsony, minden_ev: "12-25", fo: true }
+- { nev: Karácsony másnapja, minden_ev: "12-26" }

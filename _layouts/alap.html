@@ -15,7 +15,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23234534'/%3E%3Cpath d='M16 6v20M10 13h12' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script src="{{ '/oldal.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-</head>
+{% if page.naptar %}<script src="{{ '/naptar.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% endif %}</head>
 <body>
 <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
 {% if site.tervezet %}<p class="tervezet">Tervezet. A miserendet, az elérhetőségeket és a szövegeket a plébániának még jóvá kell hagynia.</p>{% endif %}

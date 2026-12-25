@@ -2,6 +2,7 @@
 layout: alap
 title: Kezdőlap
 permalink: /
+naptar: true
 ---
 {% assign hirdetes = site.posts | where: "fajta", "hirdetes" | first %}{% assign hirek = site.posts | where_exp: "p", "p.fajta != 'hirdetes'" %}<figure class="fejlec">
 <img src="{{ '/kepek/fejlec.jpg' | relative_url }}" srcset="{{ '/kepek/kicsi/fejlec.jpg' | relative_url }} 640w, {{ '/kepek/fejlec.jpg' | relative_url }} 1500w" sizes="(max-width: 1180px) 100vw, 1140px" width="1500" height="652" alt="A nemesapáti templom szentélye karácsonykor: kivilágított barokk főoltár, két feldíszített fenyőfa, bal oldalt a szószék" fetchpriority="high">
@@ -41,11 +42,9 @@ permalink: /
 {% include doboz-misek.html %}
 {% include doboz-plebania.html %}
 <section class="doboz unnepdoboz">
-<h2>Ünnepeink</h2>
-<ul>
-{% for u in site.data.unnepek %}{% if u.fo %}<li><b>{{ u.mikor }}</b> {{ u.nev }}<br><small>{{ u.hol }}</small></li>
-{% endif %}{% endfor %}</ul>
-<p><a href="{{ '/unnepeink/' | relative_url }}">Az év ünnepei és szokásai</a></p>
+<h2>Közelgő ünnepek</h2>
+<ul class="unneplista" data-unnepek="fo" data-db="5"></ul>
+<p><a href="{{ '/unnepeink/' | relative_url }}">Naptár és helyi szokások</a></p>
 </section>
 </div>
 </div>

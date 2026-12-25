@@ -32,13 +32,31 @@ Kattints ide: **[új hirdetés írása](https://github.com/nemesapatiplebania/ne
 
 Ugyanúgy működik, mint a hír, csak a fejlécében ott van a `fajta: hirdetes` sor. A legfrissebb hirdetés a kezdőlapra kerül. A Hirdetések menüpont az első hirdetéssel együtt jelenik meg.
 
+## Új esemény a naptárba
+
+1. Nyisd meg: **[ünnepek és események](https://github.com/nemesapatiplebania/nemesapatiplebania.github.io/edit/main/_data/unnepek.yml)**.
+2. A „Saját ünnepeink” sor alá írd be az eseményt így, a sorok eleji szóközökkel együtt:
+
+```
+- nev: Elsőáldozás
+  hol: Nemesapáti
+  datum: 2027-05-09
+  ido: "10:00"
+```
+
+3. Nyomd meg a **Commit changes** gombot.
+
+Az esemény bekerül az Ünnepeink oldal naptárába. Ha a kezdőlapon is látni szeretnéd, írj alá még egy sort: `fo: true`.
+
+A búcsúkat, a szentségimádási napokat és a nagy ünnepeket nem kell évente felvenni, minden évben maguktól a helyükre kerülnek. Ha valamelyik egy évben más napra esik, írd alá például azt, hogy `kiveve: [2028]`, és arra az évre vedd fel külön is, pontos dátummal.
+
 ## Mit hol lehet átírni?
 
 | Mit? | Hol? |
 | --- | --- |
 | Miserend | `_data/miserend.yml` |
 | Telefonszám, e-mail, fogadóóra, plébános | `_config.yml` |
-| Ünnepek, szokások | `_data/unnepek.yml` |
+| Naptár, ünnepek, szokások | `_data/unnepek.yml` |
 | A templom története | `templomunk.md` |
 | Fíliák | `filiak.md` |
 | Ügyintézés | `ugyintezes.md` |
