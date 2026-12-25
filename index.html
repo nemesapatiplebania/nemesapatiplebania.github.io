@@ -7,6 +7,7 @@
 <meta name="description" content="A Nemesapáti Római Katolikus Plébánia oldala: miserend, hirdetések, ügyintézés, elérhetőség. Nemesapáti, Alsónemesapáti, Vöckönd.">
 <!-- TERVEZET: amíg ez a sor itt van, a keresők nem veszik fel az oldalt. Élesítéskor törlendő. -->
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23234534'/%3E%3Cpath d='M16 6v20M10 13h12' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,9 +17,10 @@
 
 <header class="top">
   <a class="name" href="#fooldal">Szent Miklós Plébánia <span>Nemesapáti</span></a>
-  <nav aria-label="Főmenü">
-    <a href="#miserend">Miserend</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+  <nav id="menu" aria-label="Főmenü">
     <a href="#hirdetesek">Hirdetések</a>
+    <a href="#miserend">Miserend</a>
     <a href="#ugyintezes">Ügyintézés</a>
     <a href="#tortenet">Történet</a>
     <a href="#kapcsolat">Kapcsolat</a>
@@ -27,59 +29,37 @@
 
 <main>
 <section class="hero" id="fooldal">
+  <picture>
+    <source media="(max-width: 700px)" srcset="kepek/nyitokep-mobil.jpg">
+    <img src="kepek/nyitokep.jpg" alt="Zalai dombok, erdő és rét felhős ég alatt">
+  </picture>
   <div class="hero-text">
-    <h1>Isten hozta a Nemesapáti Plébánián!</h1>
-    <p>Három falu, három templom, egy közösség: Nemesapáti, Alsónemesapáti és Vöckönd.</p>
-    <dl class="sunday">
-      <div><dt>Alsónemesapáti</dt><dd>8:00</dd></div>
-      <div><dt>Nemesapáti</dt><dd>9:30</dd></div>
-      <div><dt>Vöckönd</dt><dd>12:00</dd></div>
-    </dl>
-    <p class="small">Vasárnapi szentmisék</p>
-    <p class="actions"><a class="btn" href="#miserend">Teljes miserend</a> <a class="btn ghost" href="#ugyintezes">Ügyet intéznék</a></p>
+    <h1>Nemesapáti Szent Miklós Plébánia</h1>
+    <p>Nemesapáti, Alsónemesapáti és Vöckönd katolikus közössége</p>
+    <p class="actions"><a class="btn" href="#miserend">Miserend</a> <a class="btn ghost" href="#kapcsolat">Kapcsolat</a></p>
   </div>
-  <svg class="church" viewBox="0 0 600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Rajz a nemesapáti Szent Miklós-templomról">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbfd6"/><stop offset="1" stop-color="#f6e6d8"/></linearGradient>
-      <linearGradient id="dome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d4a45"/><stop offset="1" stop-color="#c48a80"/></linearGradient>
-    </defs>
-    <rect width="600" height="640" fill="url(#sky)"/>
-    <path d="M0 470Q150 400 310 452T600 420V640H0Z" fill="#a9bf98"/>
-    <path d="M0 520Q200 460 400 505T600 480V640H0Z" fill="#7f9f72"/>
-    <!-- hajó -->
-    <path d="M40 430H330V590H40Z" fill="#f7ece2"/>
-    <path d="M40 430H330V446H40Z" fill="#dcc3b5"/>
-    <g fill="#cf9a90"><path d="M70 466h52v124H70zM152 466h52v124h-52zM234 466h52v124h-52z"/></g>
-    <g fill="#4b3a3a"><path d="M84 540v-36a12 12 0 0 1 24 0v36zM166 540v-36a12 12 0 0 1 24 0v36zM248 540v-36a12 12 0 0 1 24 0v36z"/></g>
-    <path d="M78 330H322L340 432H26Z" fill="#b5522f"/>
-    <path d="M78 330H322L325 346H73Z" fill="#cf6c45"/>
-    <g stroke="#9a4326" stroke-width="2"><path d="M66 366H328M54 390H332M42 412H336"/></g>
-    <!-- torony -->
-    <path d="M318 250H442V590H318Z" fill="#fbf2ea"/>
-    <path d="M318 250H342V590H318Z" fill="#e4cfc3"/>
-    <g fill="#cf9a90"><path d="M352 268h14v112h-14zM410 268h14v112h-14zM362 404h52v18h-52z"/><path d="M368 490v-30a20 20 0 0 1 40 0v30z"/><path d="M318 508h124v14H318zM318 536h124v14H318zM318 564h124v14H318z"/></g>
-    <path d="M370 350v-48a18 18 0 0 1 36 0v48z" fill="#463737"/>
-    <g stroke="#8a7068" stroke-width="3"><path d="M371 314h34M371 326h34M371 338h34"/></g>
-    <path d="M308 384h144v12H308z" fill="#fff"/><path d="M308 396h144v5H308z" fill="#cdb3a6"/>
-    <path d="M306 250Q306 236 320 236H350Q380 204 410 236H440Q454 236 454 250Z" fill="#fff"/>
-    <path d="M306 250h148v7H306z" fill="#cdb3a6"/>
-    <circle cx="380" cy="236" r="11" fill="#463737"/><path d="M380 229v7l5 3" stroke="#fff" stroke-width="2" fill="none"/>
-    <path d="M326 236Q312 196 352 176H408Q448 196 434 236H410Q380 204 350 236Z" fill="url(#dome)"/>
-    <path d="M358 176v-34h44v34z" fill="#f7ece2"/><path d="M372 176v-20a8 8 0 0 1 16 0v20z" fill="#463737"/>
-    <path d="M350 142Q344 116 372 104Q378 90 380 66Q382 90 388 104Q416 116 410 142Z" fill="url(#dome)"/>
-    <path d="M380 70V28M368 42h24" stroke="#c89a2c" stroke-width="5" stroke-linecap="round"/>
-    <!-- fák -->
-    <path d="M0 590H600V640H0Z" fill="#54784c"/>
-    <path d="M200 600Q176 520 206 440Q236 520 212 600Z" fill="#2d5138"/>
-    <path d="M206 440Q236 520 212 600H206Z" fill="#3f6a48"/>
-    <path d="M470 640V560Q440 556 446 516Q426 480 462 456Q456 408 504 400Q524 352 576 372L600 366V640Z" fill="#1f3a2d"/>
-    <path d="M500 640V580Q482 560 500 536Q490 500 526 490Q532 450 572 456L600 446V640Z" fill="#2f5a3f"/>
-    <path d="M0 0H190Q200 40 160 56Q150 96 104 92Q84 128 44 112Q24 140 0 128Z" fill="#1f3a2d"/>
-    <path d="M0 0H130Q134 30 104 40Q92 70 58 62Q36 86 0 76Z" fill="#2f5a3f"/>
-  </svg>
 </section>
 
-<section class="band" id="miserend">
+<section class="band" id="hirdetesek">
+  <h2>Hirdetések</h2>
+  <!-- Új hirdetés: másold le ezt az <article> blokkot, és tedd a lista elejére. Kép nélkül a <figure> rész elhagyható. -->
+  <article class="post">
+    <figure>
+      <img src="kepek/karacsony-2026.jpg" width="960" height="1096" alt="A templom belseje karácsonykor: kivilágított főoltár, két feldíszített fenyőfa, előttük betlehem">
+    </figure>
+    <div>
+      <time datetime="2026-12-25">2026. december 25.</time>
+      <h3>Áldott karácsonyt kívánunk!</h3>
+      <p>Kedves Testvérek!</p>
+      <p>Megszületett a Megváltó. A betlehemi jászol előtt hálát adunk azért, hogy Isten egészen közel jött hozzánk, és világosságot hozott az életünkbe.</p>
+      <p>Kellemes ünnepeket, békés és szeretetben gazdag karácsonyt kívánunk minden kedves hívünknek és családjának. Imádságunkban külön is gondolunk azokra, akik betegen vagy egyedül töltik ezeket a napokat.</p>
+      <p>Isten áldása kísérje mindnyájukat az új esztendőben is!</p>
+      <p class="sign">Nemesapáti Plébánia</p>
+    </div>
+  </article>
+</section>
+
+<section class="band tint" id="miserend">
   <h2>Miserend</h2>
   <div class="churches">
     <article>
@@ -113,22 +93,6 @@
   <p>Szentségimádási nap Nemesapátiban: április 1. és október 2. Szentóra: augusztus 2.</p>
 </section>
 
-<section class="band rose" id="hirdetesek">
-  <h2>Hirdetések</h2>
-  <!-- Új hirdetés: másold le az egyik <article> blokkot, és tedd a lista elejére. -->
-  <p class="small">Mintaszövegek, a valódi hirdetések helyén.</p>
-  <div class="news">
-    <article>
-      <h3>Heti hirdetések</h3>
-      <p>Ide kerülnek a hét szentmiséi, a miseszándékok és a vasárnap felolvasott hirdetések.</p>
-    </article>
-    <article>
-      <h3>Események</h3>
-      <p>Itt lehet hírt adni a búcsúkról, zarándoklatokról és közösségi alkalmakról, időponttal és helyszínnel.</p>
-    </article>
-  </div>
-</section>
-
 <section class="band" id="ugyintezes">
   <h2>Ügyintézés</h2>
   <p>Kérjük, minden ügyben előbb telefonáljon, és egyeztessen időpontot.</p>
@@ -142,14 +106,14 @@
   </div>
 </section>
 
-<section class="band green" id="tortenet">
+<section class="band tint" id="tortenet">
   <h2>A plébánia története</h2>
   <ol class="time">
-    <li><b>14. század</b><p>A plébánia már fennáll. Papjai közül név szerint először 1550-ből és 1554-ből ismerünk valakit.</p></li>
+    <li><b>14. század</b><p>A plébánia már fennáll. Papjai nevét 1550-ből és 1554-ből ismerjük.</p></li>
     <li><b>1710 körül</b><p>A török időkben elpusztult plébániát újjászervezik.</p></li>
-    <li><b>1723</b><p>Megkezdődik az anyakönyvek vezetése.</p></li>
-    <li><b>1753</b><p>A középkori templom helyén felépül a mai, szintén Szent Miklós tiszteletére.</p></li>
-    <li><b>19. század</b><p>A templomot romantikus stílusban átalakítják.</p></li>
+    <li><b>1753</b><p>A domb tetején felépül a mai templom, a középkorihoz hasonlóan Szent Miklós tiszteletére.</p></li>
+    <li><b>1770 körül</b><p>Elkészül a barokk főoltár.</p></li>
+    <li><b>19. század</b><p>A templomot romantikus stílusban átalakítják. Az épület ma műemléki védelem alatt áll.</p></li>
   </ol>
 </section>
 
@@ -169,7 +133,13 @@
 
 <footer>
   <p>Nemesapáti Római Katolikus Plébánia, <a href="https://www.veszpremiersekseg.hu/">Veszprémi Főegyházmegye</a></p>
-  <p>Ez az oldal nem használ sütiket.</p>
+  <p>Ez az oldal nem használ sütiket. Nyitókép: Syp, <a href="https://commons.wikimedia.org/wiki/File:Gelsei_t%C3%A1jk%C3%A9p.jpg">Wikimedia Commons</a></p>
 </footer>
+<script>
+const gomb = document.querySelector('.menu'), menu = document.getElementById('menu');
+const allit = nyitva => { gomb.setAttribute('aria-expanded', nyitva); menu.classList.toggle('open', nyitva); };
+gomb.addEventListener('click', () => allit(gomb.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', () => allit(false));
+</script>
 </body>
 </html>
