@@ -1,0 +1,9 @@
+- { nev: Kezdőlap, url: / }
+- { nev: Hírek, url: /hirek/ }
+- { nev: Miserend, url: /miserend/ }
+- { nev: Ünnepeink, url: /unnepeink/ }
+- { nev: Templomunk, url: /templomunk/ }
+- { nev: Fíliák, url: /filiak/ }
+- { nev: Ügyintézés, url: /ugyintezes/ }
+- { nev: Galéria, url: /galeria/ }
+- { nev: Kapcsolat, url: /kapcsolat/ }

@@ -1,0 +1,17 @@
+---
+layout: alap
+title: Hírek
+permalink: /hirek/
+leiras: A nemesapáti, alsónemesapáti és vöcköndi katolikus közösség hírei.
+---
+{% assign hirek = site.posts | where_exp: "p", "p.fajta != 'hirdetes'" %}<div class="keret oldal ketto">
+<div>
+<h1>Hírek</h1>
+<div class="hirek">
+{% assign elozo = "" %}{% for post in hirek %}{% assign ev = post.date | date: "%Y" %}{% if ev != elozo %}<h2 class="ev">{{ ev }}</h2>
+{% assign elozo = ev %}{% endif %}{% include hirsor.html %}{% endfor %}
+</div>
+</div>
+<aside class="oldalsav">
+{% include doboz-misek.html %}</aside>
+</div>

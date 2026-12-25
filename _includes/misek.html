@@ -1,0 +1,3 @@
+<dl class="misek">
+{% for n in site.data.miserend.napok %}<div><dt>{{ n.nap }}</dt>{% for m in n.misek %}<dd><b>{{ m.ora }}</b> {{ m.hely }}</dd>{% endfor %}</div>
+{% endfor %}</dl>

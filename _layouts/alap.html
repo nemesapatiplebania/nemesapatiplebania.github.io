@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign leiras = page.kivonat | default: page.leiras | default: site.description | strip_html | escape %}<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ leiras }}">
+{% if site.tervezet %}<meta name="robots" content="noindex">{% endif %}
+{% assign ogkep = site.data.kepek[page.kep].fajl | default: page.kep | default: "fejlec.jpg" %}<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title | escape }}{% endif %}">
+<meta property="og:description" content="{{ leiras }}">
+<meta property="og:image" content="{{ site.url }}/kepek/{{ ogkep }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23234534'/%3E%3Cpath d='M16 6v20M10 13h12' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/oldal.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
+{% if site.tervezet %}<p class="tervezet">Tervezet. A miserendet, az elérhetőségeket és a szövegeket a plébániának még jóvá kell hagynia.</p>{% endif %}
+<header class="fej">
+<div class="keret">
+<div class="nevsor">
+{% if page.url == "/" %}<h1 class="nev"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>{% else %}<p class="nev"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>{% endif %}
+<p class="falvak">Nemesapáti, Alsónemesapáti és Vöckönd</p>
+<button class="menugomb" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</div>
+<nav id="menu" aria-label="Főmenü">
+{% assign hirdetesek = site.posts | where: "fajta", "hirdetes" %}{% for m in site.data.menu %}<a href="{{ m.url | relative_url }}"{% if page.url == m.url %} aria-current="page"{% elsif m.url != "/" and page.url contains m.url %} aria-current="true"{% endif %}>{{ m.nev }}</a>
+{% if m.url == "/hirek/" and hirdetesek.size > 0 %}<a href="{{ '/hirdetesek/' | relative_url }}"{% if page.url == "/hirdetesek/" %} aria-current="page"{% endif %}>Hirdetések</a>
+{% endif %}{% endfor %}</nav>
+</div>
+</header>
+<main id="tartalom">
+{{ content }}
+</main>
+<footer class="lab">
+<div class="keret">
+<div>
+<p class="labcim">{{ site.plebania.nev }}</p>
+<p>{{ site.plebania.cim }}<br><a href="tel:{{ site.plebania.mobil | remove: ' ' }}">{{ site.plebania.mobil }}</a><br><a href="mailto:{{ site.plebania.email }}">{{ site.plebania.email }}</a></p>
+</div>
+<div>
+<p class="labcim">Hasznos oldalak</p>
+<p><a href="https://www.veszpremiersekseg.hu/">Veszprémi Főegyházmegye</a><br><a href="https://igenaptar.katolikus.hu/">Napi olvasmányok (Igenaptár)</a><br><a href="https://www.magyarkurir.hu/">Magyar Kurír</a><br><a href="https://miserend.hu/">Miserend.hu</a></p>
+</div>
+<div>
+<p class="labcim">Az oldalról</p>
+<p><a href="{{ '/kapcsolat/#adatkezeles' | relative_url }}">Adatkezelés</a><br><a href="{{ '/galeria/#kepek-forrasa' | relative_url }}">Képek forrása</a><br>Ez az oldal nem használ sütiket.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

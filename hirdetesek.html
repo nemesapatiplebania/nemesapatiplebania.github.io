@@ -1,0 +1,15 @@
+---
+layout: alap
+title: Hirdetések
+permalink: /hirdetesek/
+leiras: A Nemesapáti Szent Miklós Plébánia heti hirdetései.
+---
+{% assign lista = site.posts | where: "fajta", "hirdetes" %}<div class="keret oldal">
+<h1>Hirdetések</h1>
+{% for post in lista %}<section class="szoveg">
+<h2>{{ post.title }}</h2>
+{{ post.content }}
+</section>
+{% else %}<p>Jelenleg nincs hirdetés.</p>
+{% endfor %}
+</div>

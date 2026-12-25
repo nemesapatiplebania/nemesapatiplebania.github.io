@@ -1,0 +1,31 @@
+# A plébánia honlapjának beállításai
+
+title: Nemesapáti Szent Miklós Plébánia
+description: A Nemesapáti Római Katolikus Plébánia honlapja. Hírek, szentmisék rendje, templomaink, ügyintézés. Nemesapáti, Alsónemesapáti, Vöckönd.
+url: https://nemesapatiplebania.github.io
+lang: hu
+timezone: Europe/Budapest
+
+# Amíg ez true, az oldal tetején látszik a "Tervezet" sáv, és a keresők nem veszik fel az oldalt.
+# Élesítéskor írd át false-ra.
+tervezet: true
+
+# Elérhetőségek. Itt kell javítani, a kezdőlapon, a Kapcsolat oldalon és a láblécben is átíródik.
+plebania:
+  nev: Nemesapáti Római Katolikus Plébánia
+  cim: 8923 Nemesapáti, Fő u. 7.
+  mobil: +36 20 232 6364
+  telefon: +36 92 393 408
+  email: apatipleb@t-online.hu
+  fogadoora: csütörtökön 16:30-tól a szentmise kezdetéig
+  plebanos: Kovács Sándor
+
+# Technikai rész
+permalink: /hirek/:title/
+future: true
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: hir }
+exclude: [README.md]
+kramdown:
+  smart_quotes: rsquo,rsquo,bdquo,rdquo

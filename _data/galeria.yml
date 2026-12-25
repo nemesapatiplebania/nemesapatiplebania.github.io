@@ -1,0 +1,11 @@
+- cim: A nemesapáti templom belülről
+  kepek: [templombelso, foltar, apostolok]
+- cim: A nemesapáti templom kívülről
+  kepek: [nemesapati-templom, nemesapati-szentely, nemesapati-templom-regi]
+- cim: A templomkert és a keresztút
+  szoveg: A keresztút képei 2016-ban készültek, még a stációk felújítása előtt.
+  kepek: [kalvaria-kert, kalvaria-stacio, nemesapati-templomkert, kalvaria-dombormu, keresztut-03-04, keresztut-05-06, keresztut-07-08, keresztut-09-10, keresztut-11-12, keresztut-13-14]
+- cim: Alsónemesapáti
+  kepek: [alsonemesapati-templom, alsonemesapati-homlokzat, alsonemesapati-harangtorony]
+- cim: Vöckönd
+  kepek: [vockond-templom, vockond-szentely]

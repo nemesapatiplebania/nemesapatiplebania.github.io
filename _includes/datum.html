@@ -1,0 +1,1 @@
+{% assign honapok = "január,február,március,április,május,június,július,augusztus,szeptember,október,november,december" | split: "," %}{% assign honap = include.d | date: "%-m" | minus: 1 %}{{ include.d | date: "%Y" }}. {{ honapok[honap] }} {{ include.d | date: "%-d" }}.

@@ -1,0 +1,29 @@
+---
+layout: alap
+title: Kapcsolat
+permalink: /kapcsolat/
+leiras: A Nemesapáti Szent Miklós Plébánia címe, telefonszáma, e-mail-címe és fogadóórája.
+---
+<div class="keret oldal ketto">
+<div>
+<h1>Kapcsolat</h1>
+<dl class="adatok">
+<div><dt>Cím</dt><dd>{{ site.plebania.cim }}<br><a href="https://www.google.com/maps/search/?api=1&amp;query=8923%20Nemesap%C3%A1ti%2C%20F%C5%91%20utca%207" rel="noopener">Térkép és útvonal</a></dd></div>
+<div><dt>Telefon</dt><dd><a href="tel:{{ site.plebania.mobil | remove: ' ' }}">{{ site.plebania.mobil }}</a><br><a href="tel:{{ site.plebania.telefon | remove: ' ' }}">{{ site.plebania.telefon }}</a></dd></div>
+<div><dt>E-mail</dt><dd><a href="mailto:{{ site.plebania.email }}">{{ site.plebania.email }}</a></dd></div>
+<div><dt>Fogadóóra</dt><dd>{{ site.plebania.fogadoora }}</dd></div>
+<div><dt>Plébános</dt><dd>{{ site.plebania.plebanos }}</dd></div>
+</dl>
+<div class="szoveg">
+<p>Beteghez mindig telefonon hívjanak papot, ne e-mailben.</p>
+<h2>Templomaink a térképen</h2>
+<ul>
+{% for t in site.data.miserend.templomok %}<li><a href="https://www.google.com/maps/search/?api=1&amp;query={{ t.terkep }}" rel="noopener">{{ t.hely }}, {{ t.nev }}</a></li>
+{% endfor %}</ul>
+<h2 id="adatkezeles">Adatkezelés</h2>
+<p>Ez az oldal nem használ sütiket, nem méri a látogatottságot, és nincs rajta kitöltendő űrlap. A tárhelyet a GitHub adja, amely biztonsági okból naplózza a látogatók IP-címét. Erről a <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub tájékoztatójában</a> olvashat.</p>
+</div>
+</div>
+<aside class="oldalsav">
+{% include kep.html id="nemesapati-szentely" %}</aside>
+</div>

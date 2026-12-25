@@ -1,0 +1,21 @@
+---
+layout: alap
+title: Ünnepeink
+permalink: /unnepeink/
+leiras: Búcsúk, szentségimádás és helyi szokások a Nemesapáti Szent Miklós Plébánián.
+---
+<div class="keret oldal ketto">
+<div>
+<h1>Ünnepeink</h1>
+<p class="bevezeto">Az egyházi év nagy ünnepei mellett három búcsút tartunk, és őrzünk néhány régi helyi szokást is. A pontos időpontokat mindig előtte hirdetjük ki.</p>
+<dl class="evkor">
+{% for u in site.data.unnepek %}<div>
+<dt>{{ u.mikor }}</dt>
+<dd><h2>{{ u.nev }}</h2><p class="hol">{{ u.hol }}</p>{% if u.leiras %}<p>{{ u.leiras }}</p>{% endif %}</dd>
+</div>
+{% endfor %}</dl>
+<p class="apro">A szokások leírása a zaol.hu 2017-es és 2018-as cikkei alapján készült: <a href="https://www.zaol.hu/hetvege/2017/03/jozsef-a-szent-csalad-tamasza">Szent József-kilenced</a>, <a href="https://www.zaol.hu/olvaso/2017/07/szent-kristof-kozbenjarasat-kertek">járművek megáldása</a>, <a href="https://www.zaol.hu/helyi-eletstilus/2018/02/nemesapati-tajat-uralo-temploma-es-gyonyoru-videke">búzaszentelés és zarándokok</a>.</p>
+</div>
+<aside class="oldalsav">
+{% include kep.html id="kalvaria-stacio" %}</aside>
+</div>

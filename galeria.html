@@ -1,0 +1,29 @@
+---
+layout: alap
+title: Galéria
+permalink: /galeria/
+leiras: Képek a nemesapáti, alsónemesapáti és vöcköndi templomról, a templomkertről és a keresztútról.
+---
+<div class="keret galeria">
+<h1>Galéria</h1>
+<p class="bevezeto">A képre kattintva nagyobb méretben is megnézheti.</p>
+{% for cs in site.data.galeria %}<section>
+<h2>{{ cs.cim }}</h2>
+{% if cs.szoveg %}<p>{{ cs.szoveg }}</p>{% endif %}
+<div class="album">
+{% for id in cs.kepek %}{% include kep.html id=id %}{% endfor %}
+</div>
+</section>
+{% endfor %}<section class="szoveg">
+<h2>Régi felvételek a faluról</h2>
+<p>A Göcseji Múzeum és a Zempléni Múzeum gyűjteményében több régi nemesapáti kép is van. Ezeket a Hungaricana oldalán lehet megnézni:</p>
+<ul>
+<li><a href="https://gallery.hungaricana.hu/hu/GocsejiPhoto/1477989/">A falu látképe nyugatról, elöl a templommal, 1966</a></li>
+<li><a href="https://gallery.hungaricana.hu/hu/GocsejiPhoto/1477981/">A falu a szőlőhegyről, 1966</a></li>
+<li><a href="https://gallery.hungaricana.hu/hu/GocsejiPhoto/1479898/">Utcarészlet az 1940-es évekből</a></li>
+<li><a href="https://gallery.hungaricana.hu/hu/SzerencsKepeslap/1225542/">Régi nemesapáti képeslap</a></li>
+</ul>
+<h2 id="kepek-forrasa">Képek forrása</h2>
+<p>Minden kép alatt ott a készítője és a forrása. A CC BY-NC-SA 4.0 jelű képeket a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu">Creative Commons licenc</a> feltételei szerint, átméretezve tesszük közzé. Ezeket a szerző megjelölésével, nem üzleti célra, ugyanilyen feltételekkel lehet továbbadni.</p>
+</section>
+</div>

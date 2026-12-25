@@ -1,0 +1,214 @@
+# A képek adatai. A forrás és a licenc minden kép alatt megjelenik, kérjük, ne töröljétek.
+# w, h: a nagy kép mérete; kw: a kicsi kép szélessége (kepek/kicsi mappa).
+templombelso:
+  fajl: templombelso.jpg
+  w: 1500
+  h: 917
+  kw: 640
+  alt: "A templom belseje: a diadalíven tizenkét kerek apostolkép, a szentélyben kivilágított főoltár, két oldalán feldíszített fenyőfa"
+  felirat: "A hajó és a szentély karácsonykor."
+  szerzo: "Saját felvétel"
+foltar:
+  fajl: foltar.jpg
+  w: 460
+  h: 617
+  kw: 460
+  alt: "A barokk főoltár: középen Szent Miklós szobra, két oldalán az evangélisták, fent Mária megkoronázása"
+  felirat: "A Szent Miklós-főoltár az 1770-es évekből."
+  szerzo: "Saját felvétel"
+apostolok:
+  fajl: apostolok.jpg
+  w: 885
+  h: 395
+  kw: 640
+  alt: "Tizenkét kerek apostolkép a diadalíven, alattuk a főoltár felső része"
+  felirat: "Az apostolok képei a diadalíven, 1985-ből."
+  szerzo: "Saját felvétel"
+karacsony:
+  fajl: karacsony-2026.jpg
+  w: 960
+  h: 1096
+  kw: 640
+  alt: "A templom belseje karácsonykor: kivilágított főoltár, két feldíszített fenyőfa, előttük betlehem"
+  felirat: "A nemesapáti templom karácsonyi díszben."
+  szerzo: "Saját felvétel"
+nemesapati-templom:
+  fajl: nemesapati-templom.jpg
+  w: 900
+  h: 1200
+  kw: 640
+  alt: "A nemesapáti templom tornya és oldala fák között, ködös reggelen"
+  felirat: "A nemesapáti templom ködös reggelen. A torony alját sávos festés díszíti."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2658
+  licenc: "CC BY-NC-SA 4.0"
+nemesapati-szentely:
+  fajl: nemesapati-szentely.jpg
+  w: 900
+  h: 1200
+  kw: 640
+  alt: "A nemesapáti templom hátulról, háttérben a toronnyal"
+  felirat: "A nemesapáti templom a szentély felől."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2658
+  licenc: "CC BY-NC-SA 4.0"
+nemesapati-templomkert:
+  fajl: nemesapati-templomkert.jpg
+  w: 1200
+  h: 900
+  kw: 640
+  alt: "Keresztút-stációk a ködös templomkertben"
+  felirat: "A templomkert ködben."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2658
+  licenc: "CC BY-NC-SA 4.0"
+nemesapati-templom-regi:
+  fajl: nemesapati-templom-regi.jpg
+  w: 500
+  h: 333
+  kw: 500
+  alt: "A templom tornya lombok között, régebbi színes felvétel"
+  felirat: "A torony a 2000-es évek elején, a felújítás előtt."
+  szerzo: "Fotó: Halaszel, Wikimedia Commons"
+  url: https://commons.wikimedia.org/wiki/File:Nemesap%C3%A1ti_templom.jpg
+  licenc: "közkincs"
+kalvaria-kert:
+  fajl: kalvaria-kert.jpg
+  w: 1200
+  h: 900
+  kw: 640
+  alt: "Napsütötte templomkert fenyőkkel és keresztút-stációkkal"
+  felirat: "A keresztút a templomkertben, 2016 novemberében."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+kalvaria-stacio:
+  fajl: kalvaria-stacio.jpg
+  w: 900
+  h: 1200
+  kw: 640
+  alt: "Sárga és vörös stációház a templomkertben"
+  felirat: "A keresztút egyik állomása."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+kalvaria-dombormu:
+  fajl: kalvaria-dombormu.jpg
+  w: 1200
+  h: 1075
+  kw: 640
+  alt: "Festett dombormű: Jézust a keresztre szögezik"
+  felirat: "Jézust keresztre feszítik. Máriahegyi János domborműve."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-03-04:
+  fajl: keresztut-03-04.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: Jézus elesik a kereszttel, és találkozik anyjával"
+  felirat: "3. Jézus először esik el. 4. Találkozik anyjával."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-05-06:
+  fajl: keresztut-05-06.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: cirenei Simon segít, Veronika kendőt nyújt"
+  felirat: "5. Simon segít vinni a keresztet. 6. Veronika kendőt nyújt Jézusnak."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-07-08:
+  fajl: keresztut-07-08.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: Jézus másodszor elesik, és találkozik a síró asszonyokkal"
+  felirat: "7. Jézus másodszor esik el. 8. Találkozik a síró asszonyokkal."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-09-10:
+  fajl: keresztut-09-10.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: Jézus harmadszor elesik, majd megfosztják ruháitól"
+  felirat: "9. Jézus harmadszor esik el. 10. Megfosztják ruháitól."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-11-12:
+  fajl: keresztut-11-12.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: Jézust keresztre feszítik, majd meghal a kereszten"
+  felirat: "11. Jézust keresztre feszítik. 12. Meghal a kereszten."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+keresztut-13-14:
+  fajl: keresztut-13-14.jpg
+  w: 1200
+  h: 666
+  kw: 640
+  alt: "Két stációkép: Jézust leveszik a keresztről, majd sírba helyezik"
+  felirat: "13. Leveszik a keresztről. 14. Sírba helyezik."
+  szerzo: "Fotó: Aerdna, Köztérkép"
+  url: https://www.kozterkep.hu/31484/nemesapati-kalvaria-stacioi
+  licenc: "CC BY-NC-SA 4.0"
+alsonemesapati-templom:
+  fajl: alsonemesapati-templom.jpg
+  w: 1200
+  h: 900
+  kw: 640
+  alt: "Hófehér, meredek tetejű modern templom a domboldalon"
+  felirat: "Az alsónemesapáti Magyarok Nagyasszonya-templom."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2660
+  licenc: "CC BY-NC-SA 4.0"
+alsonemesapati-homlokzat:
+  fajl: alsonemesapati-homlokzat.jpg
+  w: 900
+  h: 1200
+  kw: 640
+  alt: "Az alsónemesapáti templom fehér homlokzata a bejárattal és a lépcsővel"
+  felirat: "Az alsónemesapáti templom homlokzata."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2660
+  licenc: "CC BY-NC-SA 4.0"
+alsonemesapati-harangtorony:
+  fajl: alsonemesapati-harangtorony.jpg
+  w: 1200
+  h: 900
+  kw: 640
+  alt: "Sárga harangtorony piros-fehér párkányokkal, mellette kert"
+  felirat: "Alsónemesapáti régi harangtornya a templom alatt."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2660
+  licenc: "CC BY-NC-SA 4.0"
+vockond-templom:
+  fajl: vockond-templom.jpg
+  w: 1200
+  h: 900
+  kw: 640
+  alt: "Fehér falusi templom vörös cseréptetővel, fenyők között"
+  felirat: "A vöcköndi Jézus Szíve-templom."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2661
+  licenc: "CC BY-NC-SA 4.0"
+vockond-szentely:
+  fajl: vockond-szentely.jpg
+  w: 900
+  h: 1200
+  kw: 640
+  alt: "A vöcköndi templom szentélye és tornya a kert felől"
+  felirat: "A vöcköndi templom a szentély felől."
+  szerzo: "Fotó: HA, miserend.hu"
+  url: https://miserend.hu/templom/2661
+  licenc: "CC BY-NC-SA 4.0"

@@ -1,0 +1,21 @@
+# A szentmisék rendje. Csak itt kell átírni, a kezdőlapon és a Miserend oldalon is megváltozik.
+frissitve: 2026. szeptember 7.
+napok:
+  - nap: Vasárnap
+    misek:
+      - { ora: "8:00", hely: Alsónemesapáti }
+      - { ora: "9:30", hely: Nemesapáti }
+      - { ora: "12:00", hely: Vöckönd }
+  - nap: Csütörtök
+    misek:
+      - { ora: "18:00", hely: Nemesapáti }
+  - nap: A hónap első csütörtökén
+    misek:
+      - { ora: "17:00", hely: Alsónemesapáti }
+  - nap: A hónap első péntekén
+    misek:
+      - { ora: "19:00", hely: Nemesapáti }
+templomok:
+  - { hely: Nemesapáti, nev: Szent Miklós-templom, terkep: "46.87184,16.94568", bucsu: december 6. }
+  - { hely: Alsónemesapáti, nev: Magyarok Nagyasszonya-templom, terkep: "46.85388,16.94166", bucsu: október 8. }
+  - { hely: Vöckönd, nev: Jézus Szíve-templom, terkep: "46.88897,16.95110", bucsu: Jézus Szíve vasárnapja }

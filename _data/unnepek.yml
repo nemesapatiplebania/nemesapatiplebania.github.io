@@ -1,0 +1,48 @@
+# Az év ünnepei. Amelyiknél "fo: true" áll, az a kezdőlapon is megjelenik.
+- mikor: március
+  nev: Szent József-kilenced
+  hol: Nemesapáti
+  leiras: A március 19-i ünnep előtt kilenc alkalommal, egy-egy órára gyűlnek össze imádkozni és énekelni a közösségi házban. A régi szokást 2011 körül elevenítették fel, a szövegét a helybeliek állították össze régi imádságokból és énekekből.
+- mikor: április 1.
+  nev: Szentségimádási nap
+  hol: Nemesapáti
+  fo: true
+- mikor: április vége
+  nev: Búzaszentelés
+  hol: Nemesapáti
+  leiras: Szent Márk napja (április 25.) körül templomi zászlókkal vonulnak ki a falu fölé, a villámsújtotta kereszthez, és a pap megáldja a búzát. A keresztet 1924-ben állította egy ifjú férj az esküvőjekor. Kétszer is belecsapott a villám, 2007-ben göcseji csengős keresztként újították meg.
+- mikor: június
+  nev: Jézus Szíve vasárnapja, búcsú
+  hol: Vöckönd
+  leiras: Az úrnapja utáni hét vasárnapja. 2027-ben június 6-ra esik.
+  fo: true
+- mikor: július vége
+  nev: Járművek megáldása
+  hol: mindhárom falu
+  leiras: Szent Kristóf ünnepéhez kapcsolódva autókat, traktorokat, kerékpárokat és a gyerekek rollereit is megáldja a plébános.
+- mikor: augusztus 2.
+  nev: Szentóra
+  hol: Nemesapáti
+  fo: true
+- mikor: szeptember 14.
+  nev: A Szent Kereszt felmagasztalása
+  hol: Nemesapáti
+  leiras: A templomkerti kálvária kápolnájának ünnepe. Ilyenkor gyalogos zarándokok is érkeznek a keresztúthoz.
+  fo: true
+- mikor: október 2.
+  nev: Szentségimádási nap
+  hol: Nemesapáti
+  fo: true
+- mikor: október 8.
+  nev: Magyarok Nagyasszonya, búcsú
+  hol: Alsónemesapáti
+  fo: true
+- mikor: december 6.
+  nev: Szent Miklós püspök, búcsú
+  hol: Nemesapáti
+  leiras: Templomunk védőszentjének ünnepe. Szent Miklós a legenda szerint titokban segített egy szegény család lányain, ezért teszik ki a gyerekek ma is a cipőjüket az ablakba.
+  fo: true
+- mikor: december közepe
+  nev: Szállást keres a Szent Család
+  hol: Nemesapáti
+  leiras: Karácsony előtt kilenceddel idézik fel a közösségi házban, hogyan keresett szállást Mária és József. A plébánia egyik legrégebbi szokása.

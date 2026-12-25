@@ -1,0 +1,24 @@
+---
+layout: alap
+---
+<div class="keret oldal ketto">
+<article class="cikk">
+<p class="vissza"><a href="{{ '/hirek/' | relative_url }}">Hírek</a></p>
+<h1>{{ page.title }}</h1>
+<p class="datum"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include datum.html d=page.date %}</time></p>
+{% if site.data.kepek[page.kep] %}{% include kep.html id=page.kep osztaly="cikkep" meret="(max-width: 860px) 92vw, 720px" %}{% elsif page.kep %}<figure class="kep cikkep"><img src="{{ '/kepek/' | append: page.kep | relative_url }}" alt="{{ page.kep_leiras | escape }}">{% if page.kep_forras %}<figcaption><small>{{ page.kep_forras }}</small></figcaption>{% endif %}</figure>{% endif %}
+<div class="szoveg">
+{{ content }}
+</div>
+{% if page.forras %}<p class="forras">Forrás: <a href="{{ page.forras_url }}" rel="noopener">{{ page.forras }}</a></p>{% endif %}
+</article>
+<aside class="oldalsav">
+{% assign tobbi = site.posts | where_exp: "p", "p.fajta != 'hirdetes'" | where_exp: "p", "p.url != page.url" %}{% if tobbi.size > 0 %}<section class="doboz tobbi">
+<h2>További hírek</h2>
+<ul>
+{% for p in tobbi limit: 4 %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{% include datum.html d=p.date %}</small></li>
+{% endfor %}</ul>
+</section>
+{% endif %}
+{% include doboz-misek.html %}</aside>
+</div>

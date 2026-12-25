@@ -1,0 +1,9 @@
+{% assign k = site.data.kepek[post.kep] %}<article class="hirsor">
+{% if k %}<div class="hirkep"><a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/kepek/kicsi/' | append: k.fajl | relative_url }}" alt="" width="{{ k.w }}" height="{{ k.h }}" loading="lazy"></a><small>{% include forras.html %}</small></div>
+{% elsif post.kep %}<div class="hirkep"><a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/kepek/' | append: post.kep | relative_url }}" alt="" loading="lazy"></a>{% if post.kep_forras %}<small>{{ post.kep_forras }}</small>{% endif %}</div>
+{% endif %}<div class="hirszoveg">
+<time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include datum.html d=post.date %}</time>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+<p>{{ post.kivonat | default: post.excerpt | strip_html | truncate: 230 }}</p>
+</div>
+</article>

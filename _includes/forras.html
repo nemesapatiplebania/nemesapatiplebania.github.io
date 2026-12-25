@@ -1,0 +1,1 @@
+{% if k.url %}<a href="{{ k.url }}" rel="noopener">{{ k.szerzo }}</a>{% else %}{{ k.szerzo }}{% endif %}{% if k.licenc == "közkincs" %} (közkincs){% elsif k.licenc %}, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu" rel="license noopener">{{ k.licenc }}</a>{% endif %}

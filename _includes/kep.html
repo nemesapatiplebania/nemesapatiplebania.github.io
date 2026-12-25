@@ -1,0 +1,4 @@
+{% assign k = site.data.kepek[include.id] %}<figure class="kep {{ include.osztaly }}">
+<a class="nagyit" href="{{ '/kepek/' | append: k.fajl | relative_url }}"><img src="{{ '/kepek/kicsi/' | append: k.fajl | relative_url }}" srcset="{{ '/kepek/kicsi/' | append: k.fajl | relative_url }} {{ k.kw }}w, {{ '/kepek/' | append: k.fajl | relative_url }} {{ k.w }}w" sizes="{{ include.meret | default: '(max-width: 860px) 92vw, 360px' }}" width="{{ k.w }}" height="{{ k.h }}" alt="{{ k.alt | escape }}" loading="lazy"></a>
+<figcaption>{{ k.felirat }} <small>{% include forras.html %}</small></figcaption>
+</figure>
