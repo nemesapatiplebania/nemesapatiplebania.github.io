@@ -3,6 +3,8 @@
 // Naptár és ünneplisták. Az ünnepeket a _data/unnepek.yml fájlban lehet átírni,
 // az évszámot és a hét napját ez a fájl számolja ki.
 const UNNEPEK = {{ site.data.unnepek | jsonify }};
+// Az utolsó év, amelyik látszhat (_config.yml, naptar_vege). A későbbi dátumok sehol nem jelennek meg.
+const VEGE = {{ site.naptar_vege }};
 const HONAPOK = ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];
 const HETNAPOK = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'];
 
@@ -35,7 +37,7 @@ function napja(u, ev) {
 }
 
 const evben = ev => UNNEPEK.map(u => ({ u, d: napja(u, ev) })).filter(x => x.d).sort((x, y) => x.d - y.d);
-const kovetkezok = [IDEN, IDEN + 1, IDEN + 2].flatMap(evben).filter(x => x.d >= MA);
+const kovetkezok = [IDEN, IDEN + 1, IDEN + 2].filter(ev => ev <= VEGE).flatMap(evben).filter(x => x.d >= MA);
 
 const honapnap = ({ u, d }) => u.eddig ? u.mikor : `${HONAPOK[d.getUTCMonth()]}\u00a0${d.getUTCDate()}., ${HETNAPOK[d.getUTCDay()]}${u.ido ? `, ${u.ido}` : ''}`;
 const evvel = x => `${x.d.getUTCFullYear()}. ${honapnap(x)}`;
@@ -58,22 +60,23 @@ const tetel = (x, mikor) => {
 document.querySelectorAll('[data-unnepek]').forEach(lista => {
   const jonnek = kovetkezok.filter(x => x.u[lista.dataset.unnepek] && !x.u.eddig);
   lista.append(...jonnek.slice(0, lista.dataset.db).map(x => tetel(x, evvel(x))));
+  if (!jonnek.length) (lista.closest('.doboz') || lista).hidden = true;
 });
 
 // Az Ünnepeink oldal leírásai: a következő dátumot írja melléjük, és időrendbe teszi őket.
-const leirasok = new Map([...document.querySelectorAll('.evkor [data-i]')].map(sor => [UNNEPEK[sor.dataset.i], sor]));
-kovetkezok.forEach(x => {
-  const sor = leirasok.get(x.u);
-  if (!sor) return;
-  sor.querySelector('dt').textContent = evvel(x);
+// Ha már nincs hátra ilyen nap, az idei marad ott. Az elmúlt egyszeri esemény kikerül.
+[...document.querySelectorAll('.evkor [data-i]')].map(sor => {
+  const u = UNNEPEK[sor.dataset.i], jon = kovetkezok.find(x => x.u === u);
+  return { sor, jon, x: jon || { u, d: u.datum ? null : napja(u, Math.min(IDEN, VEGE)) } };
+}).sort((a, b) => a.x.d - b.x.d).forEach(({ sor, jon, x }) => {
+  if (!x.d) return sor.remove();
+  sor.querySelector('dt').textContent = !jon && x.u.eddig ? x.u.mikor : evvel(x);
   sor.parentNode.append(sor);
-  leirasok.delete(x.u);
 });
-leirasok.forEach(sor => sor.remove()); // ami elmúlt, és nem ismétlődik
 
-// Hónapnézet
+// Hónapnézet, idén januártól az utolsó közzétett év decemberéig
 const naptar = document.querySelector('.naptar');
-if (naptar) {
+if (naptar && VEGE >= IDEN) {
   let elso = nap(IDEN, MA.getUTCMonth(), 1);
   const cim = elem('h2'), hetek = elem('tbody'), lista = elem('ul', 'unneplista');
   cim.setAttribute('aria-live', 'polite');
@@ -82,6 +85,8 @@ if (naptar) {
     const ev = elso.getUTCFullYear(), ho = elso.getUTCMonth(), vege = nap(ev, ho + 1, 1);
     const unnepek = evben(ev).filter(x => x.d.getUTCMonth() === ho);
     cim.textContent = `${ev}. ${HONAPOK[ho]}`;
+    elozo.disabled = elso <= nap(IDEN, 0, 1);
+    kovetkezo.disabled = elso >= nap(VEGE, 11, 1);
     lista.replaceChildren(...unnepek.map(x => tetel(x, honapnap(x))));
     if (!unnepek.length) lista.append(elem('li', '', 'Ebben a hónapban nincs külön ünnep.'));
     hetek.replaceChildren();
@@ -110,6 +115,7 @@ if (naptar) {
     gomb.addEventListener('click', () => { elso = nap(elso.getUTCFullYear(), elso.getUTCMonth() + honap, 1); rajzol(); });
     return gomb;
   };
+  const elozo = lapoz('Előző hónap', '‹', -1), kovetkezo = lapoz('Következő hónap', '›', 1);
   const napnevek = ['H', 'K', 'Sze', 'Cs', 'P', 'Szo', 'V'].map((rovid, i) => {
     const th = elem('th', '', rovid);
     th.scope = 'col';
@@ -117,7 +123,7 @@ if (naptar) {
     return th;
   });
   naptar.append(
-    elem('div', 'naptarfej', lapoz('Előző hónap', '‹', -1), cim, lapoz('Következő hónap', '›', 1)),
+    elem('div', 'naptarfej', elozo, cim, kovetkezo),
     elem('div', 'naptartest', elem('table', '', elem('thead', '', elem('tr', '', ...napnevek)), hetek), lista),
     elem('p', 'jelek', elem('span', '', elem('i', 'sajat'), 'plébániánk ünnepe'), ' ', elem('span', '', elem('i', 'egyhazi'), 'egyházi ünnep'))
   );

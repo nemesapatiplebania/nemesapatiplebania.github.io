@@ -35,6 +35,6 @@ Vöckönd nevét 1451-ben írták le először, és 1480-ban már temploma is vo
 
 Az új sekrestyét 1980-ban áldották meg, a belső teret 1984–85-ben, a külsőt 2017 nyarán újították fel.
 
-Búcsú: Jézus Szíve vasárnapja. Minden évben más napra esik, a dátuma a [naptárban](/unnepeink/) van.
+Búcsú: Jézus Szíve vasárnapja. Minden évben más napra esik, a dátuma az [Ünnepeink](/unnepeink/) oldalon van.
 
 <p class="apro">Források: <a href="https://www.magyarkurir.hu/hazai/megaldottak-megujult-templomot-zalai-alsonemesapatiban">Magyar Kurír</a>, <a href="https://www.zaol.hu/alsonemesapati/2010/10/nagyasszonyunk-hazank-remenye-1">zaol.hu</a>, <a href="https://szeretunkzala.hu/alsonemesapati/">Szeretünk Zala</a>, <a href="https://alsonemesapati.hu/">Alsónemesapáti honlapja</a>, <a href="https://miserend.hu/templom/2661">miserend.hu</a>, eszakzala.hu.</p>

@@ -3,10 +3,10 @@
 #
 # ÚJ ESEMÉNY: másold ezt a négy sort a "Saját ünnepeink" alá a # jelek nélkül, és írd át.
 #
-# - nev: Elsőáldozás
+# - nev: Az esemény neve
 #   hol: Nemesapáti
-#   datum: 2027-05-09
-#   ido: "10:00"
+#   datum: 2026-12-31
+#   ido: "17:00"
 #
 # ISMÉTLŐDŐ ÜNNEP: a "datum" helyett ezek közül áll ott egy.
 #   minden_ev: "04-01"    minden évben április 1-jén
@@ -97,4 +97,4 @@
 - { nev: Halottak napja, minden_ev: "11-02" }
 - { nev: Advent első vasárnapja, vasarnap: "11-27", fo: true }
 - { nev: Karácsony, minden_ev: "12-25", fo: true }
-- { nev: Karácsony másnapja, minden_ev: "12-26" }
+- { nev: Karácsony másnapja, minden_ev: "12-26", fo: true }

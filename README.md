@@ -38,10 +38,10 @@ Ugyanúgy működik, mint a hír, csak a fejlécében ott van a `fajta: hirdetes
 2. A „Saját ünnepeink” sor alá írd be az eseményt így, a sorok eleji szóközökkel együtt:
 
 ```
-- nev: Elsőáldozás
+- nev: Az esemény neve
   hol: Nemesapáti
-  datum: 2027-05-09
-  ido: "10:00"
+  datum: 2026-12-31
+  ido: "17:00"
 ```
 
 3. Nyomd meg a **Commit changes** gombot.
@@ -49,6 +49,10 @@ Ugyanúgy működik, mint a hír, csak a fejlécében ott van a `fajta: hirdetes
 Az esemény bekerül az Ünnepeink oldal naptárába. Ha a kezdőlapon is látni szeretnéd, írj alá még egy sort: `fo: true`.
 
 A búcsúkat, a szentségimádási napokat és a nagy ünnepeket nem kell évente felvenni, minden évben maguktól a helyükre kerülnek. Ha valamelyik egy évben más napra esik, írd alá például azt, hogy `kiveve: [2028]`, és arra az évre vedd fel külön is, pontos dátummal.
+
+### A következő év naptára
+
+Az oldal csak addig az évig mutatja a dátumokat, amelyik a `_config.yml` fájlban a `naptar_vege` után áll. A következő év ünnepei így csak akkor jelennek meg, amikor a plébánia jóváhagyta őket, és átírod ezt az évszámot.
 
 ## Mit hol lehet átírni?
 

@@ -10,6 +10,10 @@ timezone: Europe/Budapest
 # Élesítéskor írd át false-ra.
 tervezet: true
 
+# Eddig az évig látszanak az ünnepek a naptárban. A következő évet csak akkor írd be,
+# ha a plébánia jóváhagyta.
+naptar_vege: 2026
+
 # Elérhetőségek. Itt kell javítani, a kezdőlapon, a Kapcsolat oldalon és a láblécben is átíródik.
 plebania:
   nev: Nemesapáti Római Katolikus Plébánia
